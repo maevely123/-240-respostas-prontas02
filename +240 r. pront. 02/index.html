@@ -1,0 +1,93 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Resposta Pronta - Nunca fique sem reação</title>
+    <meta name="description" content="O Banco de Frases Inteligentes Para Nunca Mais Ficar Sem Reação." />
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600;700;800&display=swap" rel="stylesheet">
+    <script>
+      tailwind.config = {
+        theme: {
+          extend: {
+            fontFamily: {
+              sans: ['Inter', 'sans-serif'],
+            },
+            colors: {
+              brand: {
+                dark: '#0f172a',
+                primary: '#1e293b',
+                accent: '#2563eb',
+                light: '#f8fafc',
+                success: '#16a34a',
+                successHover: '#15803d'
+              }
+            }
+          }
+        }
+      }
+    </script>
+    <style>
+      html {
+        scroll-behavior: smooth;
+      }
+      @keyframes pulse-glow {
+        0%, 100% {
+          transform: scale(1);
+          box-shadow: 0 0 0 0 rgba(22, 163, 74, 0.7);
+        }
+        50% {
+          transform: scale(1.02);
+          box-shadow: 0 0 20px 0 rgba(22, 163, 74, 0.7);
+        }
+      }
+      .animate-pulse-glow {
+        animation: pulse-glow 2s infinite ease-in-out;
+      }
+      
+      @keyframes pulse-text {
+        0%, 100% {
+          transform: scale(1);
+          text-shadow: 0 0 0 rgba(250, 204, 21, 0);
+        }
+        50% {
+          transform: scale(1.05);
+          text-shadow: 0 0 20px rgba(250, 204, 21, 0.6);
+        }
+      }
+      .animate-pulse-text {
+        animation: pulse-text 2s infinite ease-in-out;
+      }
+
+      @keyframes pulse-gentle {
+        0%, 100% {
+          transform: scale(1);
+        }
+        50% {
+          transform: scale(1.05);
+        }
+      }
+      .animate-pulse-gentle {
+        animation: pulse-gentle 2s infinite ease-in-out;
+      }
+    </style>
+  <script type="importmap">
+{
+  "imports": {
+    "react-dom/": "https://esm.sh/react-dom@^19.2.3/",
+    "react/": "https://esm.sh/react@^19.2.3/",
+    "react": "https://esm.sh/react@^19.2.3",
+    "lucide-react": "https://esm.sh/lucide-react@^0.562.0"
+  }
+}
+</script>
+<link rel="stylesheet" href="/index.css">
+</head>
+  <body class="bg-brand-light text-brand-primary antialiased">
+    <div id="root"></div>
+  <script type="module" src="/index.tsx"></script>
+</body>
+</html>
